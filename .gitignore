@@ -1,0 +1,131 @@
+############################################
+# 🔵 NODE.JS (Backend / API / LangChain)
+############################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+dist/
+build/
+out/
+
+.env
+.env.local
+.env.development
+.env.production
+
+############################################
+# 🟣 PYTHON (FastAPI / RAG Pipeline)
+############################################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+venv/
+ENV/
+
+pip-log.txt
+pip-delete-this-directory.txt
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+############################################
+# 🧠 RAG / AI ARTIFACTS (VERY IMPORTANT)
+############################################
+# Embeddings / vector stores
+*.faiss
+*.index
+*.pkl
+*.pickle
+
+# Chroma / Weaviate / local vector DBs
+chroma_db/
+weaviate_data/
+qdrant_storage/
+
+# pgvector local dumps / exports
+*.sql
+pg_dump/
+database_dumps/
+
+############################################
+# 📄 PDF & DOCUMENT PIPELINE
+############################################
+uploads/
+uploaded_files/
+processed_pdfs/
+temp_pdfs/
+
+*.pdf
+
+############################################
+# 🤖 LLM / OLLAMA / LOCAL MODELS
+############################################
+ollama_models/
+models/
+*.gguf
+*.bin
+*.safetensors
+
+############################################
+# 📊 LOGS & DEBUGGING
+############################################
+logs/
+*.log
+log.txt
+debug.log
+
+############################################
+# 🧪 TESTING / EXPERIMENTS
+############################################
+tests/__pycache__/
+coverage/
+.coverage
+
+############################################
+# 🖥️ OS / IDE / EDITORS
+############################################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################################
+# ⚙️ TEMP / CACHE FILES
+############################################
+tmp/
+temp/
+.cache/
+*.tmp
+
+############################################
+# 🔐 SECURITY (NEVER COMMIT THESE)
+############################################
+*.pem
+*.key
+*.crt
+service-account.json
+
+############################################
+# 📦 OPTIONAL: DATA EXPORTS
+############################################
+exports/
+reports/
+*.csv
+*.json.bak
+
+
+output/
+*.log
+__pycache__/
+.env
